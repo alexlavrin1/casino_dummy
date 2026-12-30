@@ -4,7 +4,7 @@ This project is for practicing SQL with synthetic EU roulette bets from November
 
 The data is in `casino_dummy/roulette_bets.csv` and the SQLite database is `casino_dummy/casino.db`, in the `bets` table. Each row describes a bet, its selection, stake, winning number, and outcome. Stakes were imported as text, so the queries convert them to numbers for calculations.
 
-The SQL files in `casino_dummy` are:
+The SQL files in `casino_dummy` are the following:
 
 1. `november_stakes.sql`. This shows November bets with stakes of at least 20, grouped visually by outcome and sorted by stake.
 2. `players_december.sql`. This counts December bets for each player and bet type, showing combinations with more than five bets.
